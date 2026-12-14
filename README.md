@@ -1,4 +1,4 @@
-<img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@main/assets/header.svg" alt="Ajay Singh — software engineer building AI/ML & LLM systems, open-source contributor" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@801ba83c7b85f48af3a6af28a643ac478b4a74d7/assets/header.svg" alt="Ajay Singh — software engineer building AI/ML & LLM systems, open-source contributor" width="100%">
 
 I'm a software engineer working on AI/ML and LLM systems: the models, the retrieval and evaluation around them, and the software that keeps them running in production. I like the bugs that hide where those meet, like a training run that resumes from the wrong weights, a vector store that never builds its index, or an export that returns one row more than the search it came from. I track those down in open source and build products on the same stack.
 
@@ -29,8 +29,8 @@ In review:
 ## Projects
 
 <p>
-  <a href="https://github.com/Ajaysingh-2003/devgrill"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@main/assets/devgrill.svg" alt="DevGrill: a flight simulator for on-call engineers, with AI teammates" width="49%"></a>
-  <a href="https://github.com/Ajaysingh-2003/CivicLens"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@main/assets/civiclens.svg" alt="CivicLens: report local civic issues on a live map" width="49%"></a>
+  <a href="https://github.com/Ajaysingh-2003/devgrill"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@801ba83c7b85f48af3a6af28a643ac478b4a74d7/assets/devgrill.svg" alt="DevGrill: a flight simulator for on-call engineers, with AI teammates" width="49%"></a>
+  <a href="https://github.com/Ajaysingh-2003/CivicLens"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@801ba83c7b85f48af3a6af28a643ac478b4a74d7/assets/civiclens.svg" alt="CivicLens: report local civic issues on a live map" width="49%"></a>
 </p>
 
 **[DevGrill](https://github.com/Ajaysingh-2003/devgrill)** puts engineers on call for a live, broken system in the browser. They investigate, mitigate and fix the root cause, then a verify step replays traffic and runs chaos probes to prove the fix holds. AI teammates in the war room answer questions without giving the answer away, and an LLM judge grades the postmortem. The judge is calibrated against a hand-scored golden set and checked by eval suites for prompt injection, persona leaks, latency and cost per attempt.

@@ -34,10 +34,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Refresh the jsDelivr copies the README serves
+      - name: Refresh the jsDelivr copies of the snake
         run: |
-          for path in output/snake-dark.svg output/snake-light.svg main/assets/header.svg main/assets/devgrill.svg main/assets/civiclens.svg; do
-            ref="${path%%/*}"
-            file="${path#*/}"
-            curl -fsS -m 30 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${ref}/${file}" > /dev/null || echo "purge failed for ${path}"
+          for file in snake-dark.svg snake-light.svg; do
+            curl -fsS -m 30 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@output/${file}" > /dev/null || echo "purge failed for ${file}"
           done

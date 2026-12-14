@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
+  <title id="t">On air: CNBC Awaaz, September 2026</title>
+  <desc id="d">Ajay Singh, invited as an AI expert on CNBC Awaaz's Consumer Adda: will AI take jobs or create them, for freshers and experienced professionals.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+      .live { animation: live 1.6s ease-in-out infinite; }
+      .tick { animation: tick 22s linear infinite; }
+      @keyframes live { 50% { opacity: .25; } }
+      @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-660px); } }
+      @media (prefers-reduced-motion: reduce) { .live, .tick { animation: none; } }
+    </style>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" opacity=".025"/>
+    </pattern>
+    <radialGradient id="glow" cx="1" cy="0" r="0.95">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="win"><rect x="6" y="6" width="588" height="288" rx="12"/></clipPath>
+    <clipPath id="ticker"><rect x="128" y="252" width="466" height="42"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect x="6" y="6" width="588" height="288" fill="#0b0f14"/>
+    <rect x="6" y="6" width="588" height="288" fill="url(#glow)"/>
+    <rect x="6" y="6" width="588" height="288" fill="url(#scan)"/>
+    <rect x="6" y="6" width="588" height="36" fill="#11171e"/>
+    <line x1="6" y1="42" x2="594" y2="42" stroke="#1f2a37"/>
+    <rect x="6" y="252" width="588" height="42" fill="#161d26"/>
+    <rect x="6" y="252" width="122" height="42" fill="#e5484d"/>
+    <text x="67" y="278" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#ffffff">AI &amp; JOBS</text>
+    <g clip-path="url(#ticker)">
+      <g class="tick mono" font-size="12.5" fill="#c9d1d9">
+        <text x="140" y="278" textLength="640" lengthAdjust="spacing">WILL AI TAKE JOBS OR CREATE THEM?  ●  FRESHERS VS EXPERIENCED  ●  UPSKILLING  ●  CNBC AWAAZ  ●</text>
+        <text x="800" y="278" textLength="640" lengthAdjust="spacing">WILL AI TAKE JOBS OR CREATE THEM?  ●  FRESHERS VS EXPERIENCED  ●  UPSKILLING  ●  CNBC AWAAZ  ●</text>
+      </g>
+    </g>
+  </g>
+  <rect x="6.5" y="6.5" width="587" height="287" rx="12" fill="none" stroke="#232f3d"/>
+  <circle cx="28" cy="24" r="5" fill="#ff5f57"/><circle cx="44" cy="24" r="5" fill="#febc2e"/><circle cx="60" cy="24" r="5" fill="#28c840"/>
+  <text x="300" y="28" text-anchor="middle" class="mono" font-size="12" fill="#5f6b78">on-air — cnbc-awaaz · sep 2026</text>
+
+  <rect x="32" y="58" width="84" height="24" rx="4" fill="#e5484d"/>
+  <circle cx="46" cy="70" r="4" fill="#ffffff" class="live"/>
+  <text x="56" y="75" class="mono" font-size="12" font-weight="700" fill="#ffffff">ON AIR</text>
+  <text x="568" y="72" text-anchor="end" class="sans" font-size="16" font-weight="700" fill="#e6edf3" letter-spacing="1">CNBC AWAAZ</text>
+  <text x="568" y="90" text-anchor="end" class="mono" font-size="11.5" fill="#6b7785">Consumer Adda · panel</text>
+
+  <text x="32" y="126" class="sans" font-size="23" font-weight="700" fill="#f5f7fa">Will AI take jobs, or create them?</text>
+  <text x="32" y="152" class="sans" font-size="15.5" fill="#8b98a5">The job market for freshers and experienced professionals.</text>
+
+  <rect x="32" y="176" width="7" height="54" fill="#e5484d"/>
+  <rect x="39" y="176" width="236" height="31" fill="#f5f7fa"/>
+  <text x="52" y="198" class="sans" font-size="17" font-weight="800" fill="#0b0f14" letter-spacing=".5">AJAY SINGH</text>
+  <rect x="39" y="207" width="236" height="23" fill="#1f2937"/>
+  <text x="52" y="223" class="mono" font-size="11.5" font-weight="700" fill="#ffb4b6">AI EXPERT · PANELIST</text>
+
+  <rect x="414" y="192" width="154" height="30" rx="15" fill="#1a1012" stroke="#e5484d" stroke-opacity=".7"/>
+  <path d="M432 199 L432 215 L445 207 Z" fill="#e5484d"/>
+  <text x="453" y="212" class="mono" font-size="12.5" fill="#ffd1d2">watch panel</text>
+</svg>

@@ -1,4 +1,10 @@
-<img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@af9abcb9a15799f335a5cb3905ae7a6b196fab0e/assets/header.svg" alt="Ajay Singh — software engineer building AI/ML & LLM systems, open-source contributor" width="100%">
+<img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@c8e2e3b6ba43d13204b48f477e3e6cb776ecd6e6/assets/header.svg" alt="Ajay Singh — software engineer building AI/ML & LLM systems, open-source contributor, AI expert on CNBC Awaaz and Zee Business" width="100%">
+
+<p>
+  <a href="https://www.linkedin.com/in/ajay-singh-977a94295/"><img src="https://img.shields.io/badge/LinkedIn-Ajay_Singh-0A66C2?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/watch?v=GGL3hhzM114"><img src="https://img.shields.io/badge/on_air-CNBC_Awaaz-e5484d?style=flat-square&logo=youtube&logoColor=white" alt="On air: CNBC Awaaz"></a>
+  <a href="https://www.youtube.com/watch?v=qI1jPdzcIhI&t=417s"><img src="https://img.shields.io/badge/on_air-Zee_Business-e5484d?style=flat-square&logo=youtube&logoColor=white" alt="On air: Zee Business"></a>
+</p>
 
 I'm a software engineer working on AI/ML and LLM systems: the models, the retrieval and evaluation around them, and the software that keeps them running in production. I like the bugs that hide where those meet, like a training run that resumes from the wrong weights, a vector store that never builds its index, or an export that returns one row more than the search it came from. I track those down in open source and build products on the same stack.
 
@@ -9,6 +15,15 @@ I'm a software engineer working on AI/ML and LLM systems: the models, the retrie
 - **Machine learning and vision:** YOLO training pipelines, OCR, CLIP zero-shot classification
 - **Software engineering:** FastAPI, Postgres and PostGIS, Temporal workflows, Next.js and React, Docker
 
+## On air
+
+Indian business news channels have invited me as an AI expert to explain what AI means for jobs and for markets.
+
+<p>
+  <a href="https://www.youtube.com/watch?v=GGL3hhzM114"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@c8e2e3b6ba43d13204b48f477e3e6cb776ecd6e6/assets/onair-cnbc-awaaz.svg" alt="On air: CNBC Awaaz, Sep 2026. Will AI take jobs, or create them? Watch the panel" width="49%"></a>
+  <a href="https://www.youtube.com/watch?v=qI1jPdzcIhI&t=417s"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@c8e2e3b6ba43d13204b48f477e3e6cb776ecd6e6/assets/onair-zee-business.svg" alt="On air: Zee Business, Nov 2026. Is the AI bubble about to burst? Watch the panel" width="49%"></a>
+</p>
+
 ## Open source
 
 Fixes merged into projects people depend on:
@@ -18,6 +33,7 @@ Fixes merged into projects people depend on:
 | <img src="https://github.com/ultralytics.png?size=64" width="28" alt=""> | **[ultralytics](https://github.com/ultralytics/ultralytics)**<br><img src="https://img.shields.io/github/stars/ultralytics/ultralytics?style=flat-square&label=%E2%98%85&color=30363d" alt="stars"> | [Resumed training silently reloaded the original pretrained weights](https://github.com/ultralytics/ultralytics/pull/25816) over the checkpoint, while the optimizer and epoch still came from it | <img src="https://img.shields.io/github/pulls/detail/state/ultralytics/ultralytics/25816?style=flat-square&label=" alt="merged"> |
 | <img src="https://github.com/kestra-io.png?size=64" width="28" alt=""> | **[kestra](https://github.com/kestra-io/kestra)**<br><img src="https://img.shields.io/github/stars/kestra-io/kestra?style=flat-square&label=%E2%98%85&color=30363d" alt="stars"> | [CSV export of executions returned rows the search hid](https://github.com/kestra-io/kestra/pull/17938): both paths now build the same query | <img src="https://img.shields.io/github/pulls/detail/state/kestra-io/kestra/17938?style=flat-square&label=" alt="merged"> |
 | <img src="https://github.com/mindee.png?size=64" width="28" alt=""> | **[docTR](https://github.com/mindee/doctr)**<br><img src="https://img.shields.io/github/stars/mindee/doctr?style=flat-square&label=%E2%98%85&color=30363d" alt="stars"> | [Square pages lost their corners when straightened](https://github.com/mindee/doctr/pull/2242) at non-right angles; they are now expanded before rotating | <img src="https://img.shields.io/github/pulls/detail/state/mindee/doctr/2242?style=flat-square&label=" alt="merged"> |
+| <img src="https://github.com/sqlalchemy.png?size=64" width="28" alt=""> | **[alembic](https://github.com/sqlalchemy/alembic)**<br><img src="https://img.shields.io/github/stars/sqlalchemy/alembic?style=flat-square&label=%E2%98%85&color=30363d" alt="stars"> | [Autogenerate wrote invalid Python for `Column` objects in dialect kwargs](https://github.com/sqlalchemy/alembic/commit/2ddef1e4bd1b97f091038b782ee1de5fce0b1385) such as `postgresql_include`; they now render as column names | <img src="https://img.shields.io/badge/merged-blueviolet?style=flat-square" alt="merged"> |
 
 In review:
 
@@ -29,8 +45,8 @@ In review:
 ## Projects
 
 <p>
-  <a href="https://github.com/Ajaysingh-2003/devgrill"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@af9abcb9a15799f335a5cb3905ae7a6b196fab0e/assets/devgrill.svg" alt="DevGrill: a flight simulator for on-call engineers, with AI teammates" width="49%"></a>
-  <a href="https://github.com/Ajaysingh-2003/CivicLens"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@af9abcb9a15799f335a5cb3905ae7a6b196fab0e/assets/civiclens.svg" alt="CivicLens: report local civic issues on a live map" width="49%"></a>
+  <a href="https://github.com/Ajaysingh-2003/devgrill"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@c8e2e3b6ba43d13204b48f477e3e6cb776ecd6e6/assets/devgrill.svg" alt="DevGrill: a flight simulator for on-call engineers, with AI teammates" width="49%"></a>
+  <a href="https://github.com/Ajaysingh-2003/CivicLens"><img src="https://cdn.jsdelivr.net/gh/Ajaysingh-2003/Ajaysingh-2003@c8e2e3b6ba43d13204b48f477e3e6cb776ecd6e6/assets/civiclens.svg" alt="CivicLens: report local civic issues on a live map" width="49%"></a>
 </p>
 
 **[DevGrill](https://github.com/Ajaysingh-2003/devgrill)** puts engineers on call for a live, broken system in the browser. They investigate, mitigate and fix the root cause, then a verify step replays traffic and runs chaos probes to prove the fix holds. AI teammates in the war room answer questions without giving the answer away, and an LLM judge grades the postmortem. The judge is calibrated against a hand-scored golden set and checked by eval suites for prompt injection, persona leaks, latency and cost per attempt.

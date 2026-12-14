@@ -33,3 +33,11 @@ jobs:
           commit_message: "chore: regenerate contribution snake"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Refresh the jsDelivr copies the README serves
+        run: |
+          for path in output/snake-dark.svg output/snake-light.svg main/assets/header.svg main/assets/devgrill.svg main/assets/civiclens.svg; do
+            ref="${path%%/*}"
+            file="${path#*/}"
+            curl -fsS -m 30 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${ref}/${file}" > /dev/null || echo "purge failed for ${path}"
+          done

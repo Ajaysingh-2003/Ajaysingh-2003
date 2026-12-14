@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-labelledby="t d">
   <title id="t">DevGrill</title>
-  <desc id="d">A flight simulator for on-call engineers. Built with Next.js, FastAPI, Temporal, Postgres and Docker.</desc>
+  <desc id="d">A flight simulator for on-call engineers, with AI teammates and LLM-graded postmortems. Built with OpenAI, FastAPI, pgvector, Temporal and Next.js.</desc>
   <defs>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -24,20 +24,20 @@
 
   <text x="32" y="86" class="sans" font-size="30" font-weight="700" fill="#f5f7fa">DevGrill</text>
   <text x="166" y="86" class="mono" font-size="13" fill="#ff8a4c">get grilled before prod does</text>
-  <text x="32" y="116" class="sans" font-size="17" fill="#c9d1d9">A flight simulator for on-call engineers.</text>
+  <text x="32" y="116" class="sans" font-size="17" fill="#c9d1d9">A flight simulator for on-call engineers, with AI teammates.</text>
 
   <g class="mono" font-size="13.5" fill="#8b98a5">
     <text x="32" y="152"><tspan fill="#ff8a4c">›</tspan> debug live, broken multi-service systems in-browser</text>
-    <text x="32" y="176"><tspan fill="#ff8a4c">›</tspan> verify step replays traffic and runs chaos probes</text>
-    <text x="32" y="200"><tspan fill="#ff8a4c">›</tspan> AI-graded postmortems · 20 drills · real outages</text>
-    <text x="32" y="224"><tspan fill="#ff8a4c">›</tspan> (Cloudflare 2019, GitLab 2017, Knight Capital 2012)</text>
+    <text x="32" y="176"><tspan fill="#ff8a4c">›</tspan> LLM judge grades postmortems against a golden set</text>
+    <text x="32" y="200"><tspan fill="#ff8a4c">›</tspan> AI teammates, red-teamed against prompt injection</text>
+    <text x="32" y="224"><tspan fill="#ff8a4c">›</tspan> model routing, spend budgets, Langfuse tracing</text>
   </g>
 
   <g class="mono" font-size="12" fill="#c9d1d9">
-    <rect x="32" y="248" width="70" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="67" y="264" text-anchor="middle">Next.js</text>
-    <rect x="110" y="248" width="70" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="145" y="264" text-anchor="middle">FastAPI</text>
-    <rect x="188" y="248" width="78" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="227" y="264" text-anchor="middle">Temporal</text>
-    <rect x="274" y="248" width="78" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="313" y="264" text-anchor="middle">pgvector</text>
-    <rect x="360" y="248" width="64" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="392" y="264" text-anchor="middle">Docker</text>
+    <rect x="32" y="248" width="64" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="64" y="264" text-anchor="middle">OpenAI</text>
+    <rect x="104" y="248" width="70" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="139" y="264" text-anchor="middle">FastAPI</text>
+    <rect x="182" y="248" width="78" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="221" y="264" text-anchor="middle">pgvector</text>
+    <rect x="268" y="248" width="78" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="307" y="264" text-anchor="middle">Temporal</text>
+    <rect x="354" y="248" width="70" height="24" rx="12" fill="#161d26" stroke="#2a3644"/><text x="389" y="264" text-anchor="middle">Next.js</text>
   </g>
 </svg>

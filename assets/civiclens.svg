@@ -28,7 +28,7 @@
 
   <g class="mono" font-size="13.5" fill="#8b98a5">
     <text x="32" y="152"><tspan fill="#4cc38a">›</tspan> photo reports auto-categorised by CLIP, zero-shot</text>
-    <text x="32" y="176"><tspan fill="#4cc38a">›</tspan> PostGIS duplicate detection, AI image moderation</text>
+    <text x="32" y="176"><tspan fill="#4cc38a">›</tspan> AI image moderation, PostGIS duplicate detection</text>
     <text x="32" y="200"><tspan fill="#4cc38a">›</tspan> state and city polygons, issue routing to depts</text>
     <text x="32" y="224"><tspan fill="#4cc38a">›</tspan> points and levels, push alerts, OTP sign-in</text>
   </g>

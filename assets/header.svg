@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Ajay Singh</title>
-  <desc id="d">AI/ML and backend engineer, open-source contributor to Ultralytics, Kestra and docTR.</desc>
+  <desc id="d">Software engineer building AI/ML and LLM systems, open-source contributor to Ultralytics, Kestra and docTR.</desc>
   <defs>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -56,7 +56,7 @@
 
   <text x="48" y="168" class="sans rise r2" font-size="64" font-weight="700" fill="url(#name)" letter-spacing="-1">Ajay Singh</text>
 
-  <text x="50" y="208" class="sans rise r3" font-size="22" fill="#8b98a5">AI/ML &amp; backend engineer  ·  open-source contributor  ·  builder of DevGrill</text>
+  <text x="50" y="208" class="sans rise r3" font-size="22" fill="#8b98a5">Software engineer building AI/ML &amp; LLM systems  ·  open-source contributor</text>
 
   <g class="rise r4">
     <text x="50" y="262" class="mono" font-size="16"><tspan fill="#ff8a4c">~ $</tspan><tspan fill="#c9d1d9" dx="10">git log --author=me --merged</tspan></text>

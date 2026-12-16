@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Ajay Singh</title>
-  <desc id="d">Software engineer building AI/ML and LLM systems, open-source contributor to Ultralytics, Kestra, docTR and Alembic, invited AI expert on CNBC Awaaz and Zee Business.</desc>
+  <desc id="d">Software engineer building AI/ML and LLM systems, open-source contributor to Ultralytics, MTEB, Kestra, docTR and Alembic, invited AI expert on CNBC Awaaz and Zee Business.</desc>
   <defs>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -65,13 +65,15 @@
     <g class="mono" font-size="15">
       <rect x="50" y="280" width="132" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
       <text x="116" y="300" text-anchor="middle" fill="#ffc19c">ultralytics</text>
-      <rect x="194" y="280" width="92" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
-      <text x="240" y="300" text-anchor="middle" fill="#ffc19c">kestra</text>
-      <rect x="298" y="280" width="84" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
-      <text x="340" y="300" text-anchor="middle" fill="#ffc19c">docTR</text>
-      <rect x="394" y="280" width="100" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
-      <text x="444" y="300" text-anchor="middle" fill="#ffc19c">alembic</text>
-      <text x="510" y="300" fill="#3fb950">✓ merged upstream</text>
+      <rect x="194" y="280" width="76" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
+      <text x="232" y="300" text-anchor="middle" fill="#ffc19c">mteb</text>
+      <rect x="282" y="280" width="92" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
+      <text x="328" y="300" text-anchor="middle" fill="#ffc19c">kestra</text>
+      <rect x="386" y="280" width="84" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
+      <text x="428" y="300" text-anchor="middle" fill="#ffc19c">docTR</text>
+      <rect x="482" y="280" width="100" height="30" rx="15" fill="#1a1410" stroke="#ff8a4c" stroke-opacity=".55"/>
+      <text x="532" y="300" text-anchor="middle" fill="#ffc19c">alembic</text>
+      <text x="598" y="300" fill="#3fb950">✓ merged upstream</text>
     </g>
   </g>
 </svg>
